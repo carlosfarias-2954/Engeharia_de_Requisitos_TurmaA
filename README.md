@@ -27,7 +27,7 @@ O repositório está organizado em diretórios para facilitar a identificação 
 
 Projeto desenvolvido como parte das atividades acadêmicas, com protótipo disponibilizado para acesso online.
 
-🔗 **[Acessar protótipo NoHunger](https://carlosfarias-2954.github.io/Engeharia_de_Requisitos_TurmaA/Unidade_05/Prototipo-NO-HUNGER/)**
+🔗 **[Acessar protótipo NoHunger](https://carlosfarias-2954.github.io/Engeharia_de_Requisitos_TurmaA/Unidade_05/Prototipo_NoHunger)**
 
 ---
 
